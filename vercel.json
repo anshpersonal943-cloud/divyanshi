@@ -1,0 +1,10 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/bhatia.html" }
+  ],
+  "functions": {
+    "api/memories.js": {
+      "maxDuration": 30
+    }
+  }
+}
