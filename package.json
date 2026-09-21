@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "start": "node local-server.js",
-    "dev": "vercel dev"
+    "dev": "vercel dev",
+    "build": "echo static site ready"
   },
   "dependencies": {
     "@vercel/blob": "^0.27.0"
